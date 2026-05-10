@@ -40,7 +40,7 @@ A high-performance Python-based engine running on Cloud Run for complex voting s
 
 ### 4. Probabilistic Predictor
 A Bayesian forecasting tool that combines historical BigQuery data with real-time polling inputs. 
-*   **What-if Scenarios:** Adjust sliders for turnout, economic indicators, and swing-voter shifts to see live impact on vote share confidence intervals.
+*   **What-if Scenarios:** Adjust sliders for turnout, economic indicators and swing-voter shifts to see live impact on vote share confidence intervals.
 
 ---
 
